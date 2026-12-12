@@ -6,7 +6,7 @@
     "features": {
         "ghcr.io/devcontainers/features/node:2.1.2": {
             "version": "26.14.0",
-            "nvmVersion": "0.41.0"
+            "nvmVersion": "0.42.0"
         }
     },
     "customizations": {
